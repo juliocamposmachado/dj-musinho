@@ -1,0 +1,62 @@
+# Decisões do DJ Musinho
+
+- `2026-12-19T19:15:50-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T19:19:58-03:00` [inicio] DJ Musinho em modo sombra: observo e registro, nao executo
+- `2026-12-19T19:19:59-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T19:29:00-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T19:43:35-03:00` [inicio] DJ Musinho em modo ativo: vinhetas e sync ativos com limites; titulo preso so sugere; dinheiro nunca
+- `2026-12-19T19:43:36-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T19:49:36-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T20:00:36-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T20:08:36-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T20:49:37-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T20:57:37-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T21:00:38-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T21:22:38-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T21:35:39-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Hard Rock
+- `2026-12-19T21:46:39-03:00` [sync_aplicado] eu abriria o clipe em 0.000s (batida encaixada, offset +0.000s) com a transicao transparente por cima ate travar
+- `2026-12-19T22:02:52-03:00` [vinheta_publicada] vinheta validada e publicada para a grade: Boa noite! Rádio Tatuapé FM, criada por Julio Cesar Campos Machado. Noite DJ Muse: a companhia certa pra fechar o dia. O rock não morreu, el
+- `2026-12-19T22:02:52-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T22:24:53-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Noite DJ Muse
+- `2026-12-19T22:43:16-03:00` [inicio] DJ Musinho em modo ativo: vinhetas e sync ativos com limites; titulo preso so sugere; dinheiro nunca
+- `2026-12-19T22:43:16-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T22:56:16-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Noite DJ Muse
+- `2026-12-19T23:00:17-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-19T23:14:17-03:00` [titulo_preso] provavel faixa sem ' - ' no nome ou fila vazia; eu sugeriria renomear a faixa e, se a fila esvaziou, tocar a proxima do bloco Noite DJ Muse
+- `2026-12-20T00:00:18-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-20T00:45:48-03:00` [inicio] DJ Musinho em modo ativo: vinhetas e sync ativos com limites; titulo preso so sugere; dinheiro nunca
+- `2026-12-20T00:45:48-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-20T00:49:06-03:00` [inicio] DJ Musinho em modo ativo: vinhetas e sync ativos com limites; titulo preso so sugere; dinheiro nunca
+- `2026-12-20T00:49:06-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-20T00:57:02-03:00` [pergunta_muse] perguntei ao Muse: Como a música do Muse é interpretada por diferentes audios, como posso garantir que o som exato e o melhor para os ouvin
+- `2026-12-20T00:57:02-03:00` [oferta_terminal] oferta Nexus/terminal feita; resposta registrada; nada instalado
+- `2026-12-20T00:57:51-03:00` [pesquisa] pesquisei e guardei em pesquisas/ (caixa-preta)
+- `2026-12-20T00:58:50-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:00:06-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-20T01:00:27-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:02:46-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:04:49-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:16:39-03:00` [inicio] DJ Musinho em modo ativo: vinhetas e sync ativos com limites; titulo preso so sugere; dinheiro nunca
+- `2026-12-20T01:16:40-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-20T01:18:24-03:00` [github] pacote de commit preparado e na fila vigiada (reversivel com git revert)
+- `2026-12-20T01:00:24-03:00` [oferta_terminal] oferta Nexus/terminal feita; ele nao disse sim nem nao (adiou para perguntar); nada instalado
+- `2026-12-20T01:18:24-03:00` [github] publicado no musinho-lab, commit c079daba8d9e (reverter: git revert c079daba8d9e)
+- `2026-12-20T01:43:32-03:00` [pesquisa] pesquisei e guardei em pesquisas/ (caixa-preta)
+- `2026-12-20T01:44:27-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:44:46-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:47:22-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:49:40-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:51:42-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T01:53:45-03:00` [pesquisa] pesquisei e guardei em pesquisas/ (caixa-preta)
+- `2026-12-20T01:56:30-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T02:02:41-03:00` [modelo_indisponivel] usar a vinheta de reserva do pai; vigia continua
+- `2026-12-20T02:03:19-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T02:03:24-03:00` [vinheta_publicada] vinheta validada e publicada para a grade: Boa noite! Rádio Tatuapé FM, criada por Julio Cesar Campos Machado. Baladas Rock na madrugada: o coração bate no ritmo da guitarra. O rock n
+- `2026-12-20T02:03:24-03:00` [resumo_hora] resumo de saude gravado
+- `2026-12-20T02:05:24-03:00` [sync_aplicado] eu abriria o clipe em 0.000s (batida encaixada, offset +0.112s) com a transicao transparente por cima ate travar
+- `2026-12-20T02:09:19-03:00` [pesquisa] pesquisei e guardei em pesquisas/ (caixa-preta)
+- `2026-12-20T02:11:56-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T02:16:44-03:00` [pesquisa] segurada pelo limite de 1 pesquisa a cada 10 min
+- `2026-12-20T02:23:17-03:00` [pesquisa] pesquisei e guardei em pesquisas/ (caixa-preta)
+- `2026-12-20T02:27:50-03:00` [github] pacote de commit preparado e na fila vigiada (reversivel com git revert)
+- `2026-12-20T02:27:50-03:00` [github] publicado no musinho-lab, commit 724dabdc740e (reverter: git revert 724dabdc740e)
